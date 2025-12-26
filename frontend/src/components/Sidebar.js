@@ -7,7 +7,7 @@ const Sidebar = () => {
   const location = useLocation();
 
   const menuItems = [
-    { icon: Home, label: 'Home', path: '/' },
+    { icon: Home, label: 'Home', path: '/dashboard' },
     { icon: LayoutGrid, label: 'Category', path: '/categories' },
     { icon: List, label: 'Subcategory', path: '/subcategories' },
     { icon: Package, label: 'Products', path: '/products' },
