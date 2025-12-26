@@ -30,7 +30,7 @@ const Login = () => {
       setAuthToken(token);
       setUser(user);
       toast.success('Login successful!');
-      navigate('/');
+      navigate('/dashboard');
     } catch (error) {
       toast.error(error.response?.data?.detail || 'Login failed');
     } finally {
